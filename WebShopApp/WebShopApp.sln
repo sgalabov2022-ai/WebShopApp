@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.37628.2 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebShopApp", "WebShopApp.csproj", "{A2D5297E-21F8-4E8F-983C-9C477C229F05}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebShopApp.Infrastructure", "..\WebShopApp.Infrastructure\WebShopApp.Infrastructure.csproj", "{C3255CA4-422C-4492-9FE3-05B4AD444E30}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{A2D5297E-21F8-4E8F-983C-9C477C229F05}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A2D5297E-21F8-4E8F-983C-9C477C229F05}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A2D5297E-21F8-4E8F-983C-9C477C229F05}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3255CA4-422C-4492-9FE3-05B4AD444E30}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3255CA4-422C-4492-9FE3-05B4AD444E30}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3255CA4-422C-4492-9FE3-05B4AD444E30}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3255CA4-422C-4492-9FE3-05B4AD444E30}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
