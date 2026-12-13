@@ -3,9 +3,12 @@
     ViewData["Title"] = "Index";
 }
 <h1>Index</h1>
-<p>
-    <a asp-action="Create">Create New</a>
-</p>
+@if ((this.User.Identity.IsAuthenticated) && (this.User.IsInRole("Administrator")))
+{
+    <p>
+        <a asp-action="Create">Create New</a>
+    </p>
+}
 <form asp-controller="Product" asp-action="Index" method="get">
     <p>
         Brand: <input type="text" name="SearchStringBrandName" />
@@ -80,13 +83,17 @@
                     @Html.DisplayFor(modelItem => item.Discount) %
                 </td>
                 <td>
-
-                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btnwarning">Edit</a>
+                    @if ((this.User.Identity.IsAuthenticated) && (this.User.IsInRole("Administrator")))
+                    {
+                        <a asp-action="Edit" asp-route-id="@item.Id" class="btn btnwarning">Edit</a>
+                    }
 
                     <a asp-action="Details" asp-route-id="@item.Id" class="btn btnsuccess">Details</a>
 
-                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btndanger">Delete</a>
-
+                    @if ((this.User.Identity.IsAuthenticated) && (this.User.IsInRole("Administrator")))
+                    {
+                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn btndanger">Delete</a>
+                    }
                 </td>
             </tr>
         }
