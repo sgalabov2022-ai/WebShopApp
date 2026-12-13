@@ -3,7 +3,6 @@ using Microsoft.EntityFrameworkCore;
 using WebShopApp.Core.Contracts;
 using WebShopApp.Core.Services;
 using WebShopApp.Infrastructure.Data;
-using WebShopApp.Infrastructure.Data;
 using WebShopApp.Infrastructure.Data.Domain;
 using WebShopApp.Infrastructure.Data.Infrastructure;
 
